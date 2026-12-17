@@ -18,7 +18,7 @@ spec:
           volumes:
             - name: dynamic-modules
               image:
-                reference: ghcr.io/tetratelabs/built-on-envoy/composer:0.16.0
+                reference: ghcr.io/tetratelabs/built-on-envoy/composer:0.17.0
                 pullPolicy: IfNotPresent
 
             - name: coraza-cp-config
